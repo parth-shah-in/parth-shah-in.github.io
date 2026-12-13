@@ -159,6 +159,10 @@ p{margin:0 0 1em;max-width:66ch}
 .reel.second{margin-top:clamp(2rem,4vw,3rem);grid-template-columns:repeat(4,minmax(0,1fr))}
 .reel.second .clip .frame,.reel.third .clip .frame{height:clamp(340px,34vw,460px)}
 .reel.third{margin-top:clamp(2rem,4vw,3rem)}
+.reel.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.reel.second.has-wide{grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}
+@media (max-width:860px){.reel.trio,.reel.second.has-wide{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.reel.trio,.reel.second.has-wide{grid-template-columns:1fr}}
 @media (max-width:860px){.reel,.reel.second{grid-template-columns:1fr 1fr}.reel.second .clip .frame,.reel.third .clip .frame{height:auto}.clip.wide{grid-column:1/-1;order:-1}.clip .frame{height:auto;aspect-ratio:9/14}.clip.wide .frame{aspect-ratio:16/9}}
 @media (max-width:520px){.reel{grid-template-columns:1fr}.clip .frame{aspect-ratio:4/5}}
 
